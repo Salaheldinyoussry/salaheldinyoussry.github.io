@@ -1,0 +1,7 @@
+<div class="affiliations">
+  {% for a in site.data.affiliations %}
+    <a class="aff-logo" href="{{ a.url }}" target="_blank" rel="noopener noreferrer" title="{{ a.name }} · {{ a.role }}">
+      <img src="{{ '/assets/img/logos/' | append: a.logo | relative_url }}" alt="{{ a.name }}" loading="lazy">
+    </a>
+  {% endfor %}
+</div>

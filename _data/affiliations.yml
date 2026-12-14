@@ -1,0 +1,16 @@
+# Shown on the home page under the bio
+- name: "Institut Polytechnique de Paris"
+  role: "PhD"
+  years: "2026 – present"
+  logo: ipparis.png
+  url: https://www.ip-paris.fr/
+- name: "Max Planck Institute for Informatics"
+  role: "M.Sc. thesis"
+  years: "2025 – 2026"
+  logo: mpi.jpg
+  url: https://www.mpi-inf.mpg.de/
+- name: "Huawei Munich Research Center"
+  role: "Research intern"
+  years: "2024"
+  logo: huawei.png
+  url: https://www.huawei.com/
